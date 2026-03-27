@@ -1,0 +1,89 @@
+📘 📌 PROJECT DOCUMENTATION
+🚀 Doubt Connect – Student Doubt Solving Platform
+🧠 1. Introduction
+
+Doubt Connect is a full-stack web application designed to help students ask and resolve academic doubts efficiently.
+It provides a collaborative environment where users can post questions and receive answers from peers or mentors.
+
+🎯 2. Objective
+To create a platform for easy doubt clarification
+To enable student-to-student knowledge sharing
+To provide a centralized system for academic queries
+🏗️ 3. System Architecture
+Frontend (React + Vite)
+        ↓
+Backend (Node.js + Express)
+        ↓
+Database (MongoDB)
+🧰 4. Technologies Used
+💻 Frontend
+HTML, CSS, JavaScript
+React.js
+Vite
+🖥️ Backend
+Node.js
+Express.js
+🗄️ Database
+MongoDB
+📂 5. Project Structure
+doubt_connect/
+├── client/        # React frontend
+│   ├── src/
+│   ├── components/
+│   ├── pages/
+│   └── App.jsx
+│
+├── server/        # Backend
+│   ├── routes/
+│   ├── controllers/
+│   ├── models/
+│   └── server.js
+│
+├── .gitignore
+└── README.md
+⚙️ 6. Features
+👤 User Registration & Login
+❓ Post doubts/questions
+💬 Answer questions
+📄 View all doubts
+🔍 Basic filtering/search
+🔄 7. Working Principle
+User logs into the system
+User submits a doubt
+Frontend sends request to backend API
+Backend processes and stores data in database
+Other users can view and answer
+Answers are displayed in real-time UI (or fetched dynamically)
+🧪 8. Modules Description
+🔹 User Module
+Handles authentication
+Stores user details
+🔹 Question Module
+Allows posting of doubts
+Stores question data
+🔹 Answer Module
+Allows users to respond
+Links answers to questions
+🗃️ 9. Database Design (Basic)
+
+Collections:
+
+Users
+id, name, email, password
+Questions
+id, title, description, userId
+Answers
+id, answerText, questionId, userId
+🚨 10. Limitations
+No real-time chat (if not implemented)
+No ranking/upvote system
+Limited UI/UX enhancements
+🚀 11. Future Enhancements
+🔔 Notification system
+💬 Real-time chat (Socket.io)
+👍 Upvote/downvote system
+🤖 AI-based answer suggestions
+📱 Mobile responsiveness
+💼 12. Conclusion
+
+Doubt Connect provides an efficient and scalable solution for resolving academic doubts. It enhances collaborative learning and can be further extended with advanced features for better user engagement.
